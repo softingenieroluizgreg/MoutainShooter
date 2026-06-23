@@ -1,4 +1,4 @@
-from idlelib import window
+
 
 from code.Game import Game
 
